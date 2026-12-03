@@ -1,6 +1,6 @@
 {
   "name": "@automattic/mcp-wpcom-remote",
-  "version": "0.5.4",
+  "version": "0.5.5",
   "description": "MCP WordPress.com remote proxy server",
   "engines": {
     "node": ">=18.0.0"
@@ -40,7 +40,7 @@
     "deps:check": "npm outdated"
   },
   "dependencies": {
-    "@automattic/mcp-wordpress-remote": "^0.5.3",
+    "@automattic/mcp-wordpress-remote": "^0.5.6",
     "@tootallnate/quickjs-emscripten": "^0.23.0",
     "https-proxy-agent": "^7.0.6",
     "pac-resolver": "^7.0.1",

@@ -43,6 +43,23 @@ Add to your MCP client configuration (e.g., Claude Desktop's `claude_desktop_con
 
 That's it! No additional configuration needed for WordPress.com.
 
+### Direct Remote Connection (Agent Foundation / a13n)
+
+If your MCP client supports remote Streamable HTTP with OAuth 2.1 DCR, you can connect to `https://public-api.wordpress.com/wpcom/v2/mcp/v1` directly without the local Node.js proxy.
+
+WordPress.com is listed as a built-in remote MCP preset in [Agent Foundation (a13n)](https://a13n.dev/integrations/#wordpress-com). Harness UI YAML configuration:
+
+```yaml
+schema_version: "2"
+kind: mcp_server
+id: mcp-wordpress-com
+name: WordPress.com
+transport:
+  url: https://public-api.wordpress.com/wpcom/v2/mcp/v1
+  oauth:
+    registration: dcr
+```
+
 ## WordPress.com Defaults
 
 This package automatically configures:
